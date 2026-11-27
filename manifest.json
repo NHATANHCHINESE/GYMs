@@ -1,0 +1,26 @@
+{
+  "name": "Liftly — Gym, Cardio & Body Tracker",
+  "short_name": "Liftly",
+  "description": "Ứng dụng cá nhân theo dõi lịch tập Gym, Cardio, PR và tiến độ cơ thể tối ưu cho iPhone.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#9ED1CD",
+  "theme_color": "#9ED1CD",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
