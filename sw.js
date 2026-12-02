@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'liftly-ghpages-v5';
+const CACHE_VERSION = 'liftly-ghpages-v6';
 const PRECACHE_URLS = [
   './',
   './index.html',
